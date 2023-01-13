@@ -10,3 +10,4 @@
    - [Defining actions.py](Defining-actions.py-file)
    - [Defining the domain.yml](Defining-the-domain.yml)
    - [Defining stories in the stories.yml](Defining-stories-in-the-stories.yml-file)
+   - [Defining rules.ym](Defining-rules.yml-file)
