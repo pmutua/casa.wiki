@@ -2,7 +2,7 @@
  
  - [Overview](Overview)
 ## Introduction 
-- [The mportance of chatbots in today's world](The-importance-of-chatbots-in-today's-world)
+- [The importance of chatbots in today's world](The-importance-of-chatbots-in-today's-world)
 - [Rasa as an open source conversational AI framework](Rasa-as-an-open-source-conversational-AI-framework)
 ## Get Started
 - [Defining the intents & entities](Defining-the-intents-and-entities)
