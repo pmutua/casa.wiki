@@ -6,3 +6,4 @@
    - [Defining the intents & entities](Defining-the-intents-and-entities)
    - [Building the dialogue flow](Building-the-dialogue-flow)
    - [Setting up the development environment](Setting-up-the-development-environment)
+   - [Defining intents and entities in the nlu.yml](Defining-intents-and-entities-in-the-NLU.yml-file)
