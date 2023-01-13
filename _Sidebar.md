@@ -12,6 +12,9 @@
 - [Defining the domain.yml](Defining-the-domain.yml)
 - [Defining stories in the stories.yml](Defining-stories-in-the-stories.yml-file)
 - [Defining rules.yml](Defining-rules.yml-file)
-- [Defining the endpoints.yml](Defining-the-endpoints.yml-file)
 - [Setting up the config.yml](Setting-up-the-config.yml-file)
+
+### Integrating the chatbot with channels
+- [Defining the endpoints.yml](Defining-the-endpoints.yml-file)
+
 - [Deploying the chatbot](Deploying-the-chatbot)
