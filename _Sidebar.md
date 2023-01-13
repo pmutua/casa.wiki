@@ -11,3 +11,4 @@
    - [Defining the domain.yml](Defining-the-domain.yml)
    - [Defining stories in the stories.yml](Defining-stories-in-the-stories.yml-file)
    - [Defining rules.yml](Defining-rules.yml-file)
+   - [Defining the endpoints.yml](Defining-the-endpoints.yml-file)
