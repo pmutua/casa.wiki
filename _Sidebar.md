@@ -13,3 +13,4 @@
    - [Defining rules.yml](Defining-rules.yml-file)
    - [Defining the endpoints.yml](Defining-the-endpoints.yml-file)
    - [Setting up the config.yml](Setting-up-the-config.yml-file)
+   - [Deploying the chatbot](Deploying-the-chatbot)
