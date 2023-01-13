@@ -12,3 +12,7 @@ In general, I would recommend using Heroku as a starting point if you're new to 
 If you have a specific infrastructure and want more control over the deployment environment, using Docker or cloud-based platform like AWS, Azure or GCP would be a better option.
 
 Once you have chosen a platform, you can use the platform's documentation to learn how to deploy your bot. The process typically involves creating an account, setting up a new application, and then deploying your bot to that application using Git or other version control tools.
+
+
+
+
