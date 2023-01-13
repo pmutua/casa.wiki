@@ -1,7 +1,7 @@
 # Notes
  
  - [Overview](Overview)
- - [Rasa Open Source Conversational AI framework](Rasa-as-an-open-source-conversational-AI-framework)
+ - [Introduction](Rasa-as-an-open-source-conversational-AI-framework)
  - [Get Started](wiki)
    - [Defining the intents & entities](Defining-the-intents-and-entities)
    - [Building the dialogue flow](Building-the-dialogue-flow)
