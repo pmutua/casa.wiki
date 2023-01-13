@@ -60,8 +60,7 @@ Also, it's important to keep testing the dialogue flow and making adjustments as
 # Decision Tree
 
 <center>
- <iframe src="https://miro.com/app/live-embed/uXjVPBpjCAs=/?moveToViewport=-1185,-818,5823,3190&embedId=152234847428"></iframe>
+![My First Board](https://user-images.githubusercontent.com/16241851/212269010-2e0eb654-1d70-4647-a2b3-f79c672be0e2.jpg)
+
 </center>
 
-
-<iframe src="http://ec2-174-129-178-18.compute-1.amazonaws.com/fliox/" style="border: 0;" title="DemoHub" width="800" height="450"></iframe>
