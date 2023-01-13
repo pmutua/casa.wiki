@@ -63,4 +63,4 @@ Also, it's important to keep testing the dialogue flow and making adjustments as
 ![My First Board](https://user-images.githubusercontent.com/16241851/212269010-2e0eb654-1d70-4647-a2b3-f79c672be0e2.jpg)
 
 </center>
-
+<img src="https://user-images.githubusercontent.com/16241851/212269010-2e0eb654-1d70-4647-a2b3-f79c672be0e2.jpg" alt="Girl in a jacket" width="500" height="600">
