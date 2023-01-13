@@ -59,16 +59,14 @@ Also, it's important to keep testing the dialogue flow and making adjustments as
 
 # Decision Tree
 
-<iframe width="768" height="432" src="https://miro.com/app/live-embed/uXjVPBpjCAs=/?moveToViewport=-1185,-818,5823,3190&embedId=152234847428" frameborder="0" scrolling="no" allow="fullscreen; clipboard-read; clipboard-write" allowfullscreen></iframe>
+   <iframe src=
+"https://ide.geeksforgeeks.org/index.php"
+            height="200"
+            width="400">
+         
+    </iframe>
 
 
 <center>
- <iframe width="768" 
-         height="432" 
-         src="https://miro.com/app/live-embed/uXjVPBpjCAs=/?moveToViewport=-1185,-818,5823,3190&embedId=152234847428" 
-         scrolling="no"
-         allow="fullscreen;
-         clipboard-read; clipboard-write"
-         allowfullscreen>
- </iframe>
+ <iframe src="https://miro.com/app/live-embed/uXjVPBpjCAs=/?moveToViewport=-1185,-818,5823,3190&embedId=152234847428"></iframe>
 </center>
