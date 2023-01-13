@@ -1,8 +1,8 @@
 # Notes
  
  - [Overview](Overview)
- - [Coding guidelines](coding-guidelines)
-   - [TypeScript guideline](typescript-guideline)
+ - [Introduction](coding-guidelines)
+   - [Rasa Open Source Conversational AI framework](Rasa-as-an-open-source-conversational-AI-framework)
    - [SCSS styling guideline](scss-guideline)
    - [Git Commit guidelines](Git-Commit-Guidelines)
  - [Feedback channels](feedback-channels)
