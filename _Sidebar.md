@@ -1,6 +1,6 @@
 # Notes
  
- - [How to contribute](How-to-Contribute)
+ - [Overview](Overview)
  - [Coding guidelines](coding-guidelines)
    - [TypeScript guideline](typescript-guideline)
    - [SCSS styling guideline](scss-guideline)
