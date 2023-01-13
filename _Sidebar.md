@@ -8,3 +8,4 @@
    - [Setting up the development environment](Setting-up-the-development-environment)
    - [Defining intents and entities in the nlu.yml](Defining-intents-and-entities-in-the-NLU.yml-file)
    - [Defining the domain.yml](Defining-the-domain.yml)
+   - [Defining stories in the stories.yml](Defining-stories-in-the-stories.yml-file)
