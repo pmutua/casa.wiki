@@ -62,3 +62,5 @@ Also, it's important to keep testing the dialogue flow and making adjustments as
 Here is the link of the bot decision tree that I created. 
 
 [Bot Decision Tree](https://miro.com/app/board/uXjVPBpjCAs=/?share_link_id=9103851754)
+
+[ ![](https://miro.com/app/board/uXjVPBpjCAs=/?share_link_id=9103851754) ](https://miro.com/app/board/uXjVPBpjCAs=/?share_link_id=9103851754)
