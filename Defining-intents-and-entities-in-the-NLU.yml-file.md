@@ -5,7 +5,6 @@ The `nlu.yml` file is where you provide examples of the intents and entities tha
 Here's an example of how you might define the details for the **intents** and **entities** for a real estate agent bot in the `data/nlu.yml` file:
 
 ```yml
-# nlu.yml
 
 common_examples:
 - intent: greeting
@@ -18,24 +17,24 @@ common_examples:
 
 - intent: find_property
   examples:
-  - text: I'm looking for a 3-bedroom house in Los Angeles for under $500,000.
+  - text: I'm looking for a 3-bedroom house in Nairobi for under Ksh 500,000.
     entities:
     - bedrooms: 3
     - property_type: house
-    - location: Los Angeles
-    - price_range: under $500,000
-  - text: Can you help me find a 2-bedroom apartment in New York City for under $1,000,000.
+    - location: Nairobi
+    - price_range: under Ksh 500,000
+  - text: Can you help me find a 2-bedroom apartment in Mombasa for under Ksh 1,000,000.
     entities:
     - bedrooms: 2
     - property_type: apartment
-    - location: New York City
-    - price_range: under $1,000,000
-  - text: I need to find a 4-bedroom condo in Chicago for between $1,000,000 and $2,000,000.
+    - location: Mombasa
+    - price_range: under Ksh 1,000,000
+  - text: I need to find a 4-bedroom condo in Kisumu for between Ksh 1,000,000 and Ksh 2,000,000.
     entities:
     - bedrooms: 4
     - property_type: condo
-    - location: Chicago
-    - price_range: between $1,000,000 and $2,000,000
+    - location: Kisumu
+    - price_range: between Ksh 1,000,000 and Ksh 2,000,000
 
 - intent: list_properties
   examples:
