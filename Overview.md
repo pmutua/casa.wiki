@@ -5,7 +5,7 @@
 * Explain how to install Rasa and its dependencies on your machine.
 * Show how to create a new Rasa project and explain the file structure.
 * Demonstrate how to test the installation by running a basic Rasa command.
-# Defining the intents and entities
+# 🔍 Defining the intents and entities
 * Explain what intents and entities are and their significance in building a chatbot.
 * Show how to define intents and entities in Rasa using the NLU file.
 * Demonstrate how to test the intents and entities using the Rasa command line.
