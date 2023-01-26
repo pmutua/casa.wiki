@@ -1,6 +1,7 @@
 # 📣 Introduction
-* Importance of chatbots in today's world and the various industries they are used in.
-* Rasa as an open-source conversational AI framework that can be used to build chatbots.
+* 🤖 [Importance of chatbots](https://github.com/pmutua/casa/wiki/The-importance-of-chatbots-in-today's-world)
+* [ℹ️](https://emojipedia.org/information/) [Rasa as an open source conversational AI framework](https://github.com/pmutua/casa/wiki/Rasa-as-an-open-source-conversational-AI-framework)
+🌟 [Bot potential features](https://github.com/pmutua/casa/wiki/Potential-features)
 
 # [▶️](https://emojiguide.com/symbols/play-button/#:~:text=play%20button%20%E2%96%B6%EF%B8%8F&text=This%20emoji%20is%20used%20when,You%20probably%20did!) Get Started
 * 🔍 [Defining the intents & entities](https://github.com/pmutua/casa/wiki/Defining-the-intents-and-entities)
