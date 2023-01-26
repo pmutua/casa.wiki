@@ -49,4 +49,5 @@ templates:
 
 ```
 
-The domain.yml file should include the intents, entities, and slots that you've defined in the nlu.md file. The intents and entities
+The domain.yml file should include the intents, entities, and slots that you've defined in the nlu.md file.
+The intents and entities
