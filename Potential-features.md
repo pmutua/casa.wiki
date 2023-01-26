@@ -1,11 +1,9 @@
-Here are some potential features that could be included in an AI-powered property agent assistant chatbot:
+Here are some potential features that could be included in an AI-powered property agent assistant chatbot (_features that are checked_) means we have implemented them in the tutorial:
 
-* **Property search**: The chatbot should be able to search and filter properties based on criteria such as location, price, number of bedrooms and bathrooms, etc.
+- [x] **Property search**: The chatbot should be able to search and filter properties based on criteria such as location, price, number of bedrooms and bathrooms, etc.
 
+- [x] **Property scheduling**: The chatbot should be able to schedule property viewings, answer questions about the property, and provide virtual tours and images.
 * **Property recommendations**: The chatbot should be able to recommend properties to users based on their preferences and search history.
-
-* **Property scheduling**: The chatbot should be able to schedule property viewings, answer questions about the property, and provide virtual tours and images.
-
 * **Lease management**: The chatbot should be able to assist with lease management, including rent payments, renewals, and lease termination.
 
 * **Personalized communication**: The chatbot should be able to understand the user's needs and preferences, and provide personalized communication and service.
