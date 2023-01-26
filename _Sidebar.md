@@ -1,6 +1,6 @@
 # Overview
 - [Overview](Overview)
-- [Bot potential features](Potential-features)
+- 🌟 [Bot potential features](Potential-features)
 
 # Introduction 
 - [The importance of chatbots in today's world](The-importance-of-chatbots-in-today's-world)
