@@ -1,4 +1,4 @@
-# [⚙️](https://emojipedia.org/gear/)Setup
+# [⚙️](https://emojipedia.org/gear/) Setup
 [❗](https://emojipedia.org/exclamation-mark/)[❗](https://emojipedia.org/exclamation-mark/)[❗](https://emojipedia.org/exclamation-mark/) **Prerequisite**: You need to have Python installed in your machine. If you don't have Python got to [python.org](https://www.python.org/). Install only versions **3.7**, **3.8** , **3.9**  and **3.10**
 
 <blockquote>Currently, rasa supports the following Python versions: 3.7 , 3.8 , 3.9 and 3.10 . Note that Python 3.10 is not currently supported for rasa installations on Apple Silicon. The blocker consists of current inability to update to Tensorflow version >= 2.10. x which is pending the resolution of a Tensorflow bug.
@@ -62,7 +62,7 @@ source env/bin/activate
 
 ***
 
-# [📦](https://emojipedia.org/package/)[Installing RASA and it's dependencies](https://rasa.com/docs/rasa/installation/installing-rasa-open-source/) 
+# [📦](https://emojipedia.org/package/) [Installing RASA and it's dependencies](https://rasa.com/docs/rasa/installation/installing-rasa-open-source/) 
 
 1. Install Rasa: Once Python is installed, you can install Rasa using pip, the package installer for Python. Open the command prompt or terminal and run the following command:
 
