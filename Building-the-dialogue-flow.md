@@ -61,7 +61,7 @@ This dialogue flow provides a general idea of how the chatbot could respond to d
 Also, it's important to keep testing the dialogue flow and making adjustments as necessary.
 
 
-# [ℹ️](https://emojipedia.org/information/) Decision Tree Diagram
+# 🕸️ Decision Tree Diagram
 
  A decision tree is a map of the possible outcomes of a series of related choices.
 
