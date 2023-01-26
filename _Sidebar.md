@@ -6,7 +6,7 @@
 - 🤖 [Importance of chatbots](The-importance-of-chatbots-in-today's-world)
 - [ℹ️](https://emojipedia.org/information/) [Rasa as an open source conversational AI framework](Rasa-as-an-open-source-conversational-AI-framework)
 # Get Started
-- [🤔](https://emojipedia.org/thinking-face/)[Defining the intents & entities](Defining-the-intents-and-entities)
+- [🤔](https://emojipedia.org/thinking-face/) [Defining the intents & entities](Defining-the-intents-and-entities)
 - [Building the dialogue flow](Building-the-dialogue-flow)
 - [Setting up the development environment](Setting-up-the-development-environment)
 - [Defining intents and entities in the nlu.yml](Defining-intents-and-entities-in-the-NLU.yml-file)
