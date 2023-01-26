@@ -1,9 +1,7 @@
 # 📣 Introduction
-* Introduce yourself and give a brief overview of what the video will cover.
-* Explain the importance of chatbots in today's world and the various industries they are used in.
-* Introduce Rasa as an open-source conversational AI framework that can be used to build chatbots.
-
-# Setting up the development environment
+* Importance of chatbots in today's world and the various industries they are used in.
+* Rasa as an open-source conversational AI framework that can be used to build chatbots.
+# [⚙️](https://emojipedia.org/gear/) Setting up the development environment
 * Explain how to install Rasa and its dependencies on your machine.
 * Show how to create a new Rasa project and explain the file structure.
 * Demonstrate how to test the installation by running a basic Rasa command.
