@@ -4,7 +4,7 @@
 
 # Introduction 
 - 🤖 [Importance of chatbots in today's world](The-importance-of-chatbots-in-today's-world)
-- [Rasa as an open source conversational AI framework](Rasa-as-an-open-source-conversational-AI-framework)
+- [ℹ️](https://emojipedia.org/information/)[Rasa as an open source conversational AI framework](Rasa-as-an-open-source-conversational-AI-framework)
 # Get Started
 - [Defining the intents & entities](Defining-the-intents-and-entities)
 - [Building the dialogue flow](Building-the-dialogue-flow)
