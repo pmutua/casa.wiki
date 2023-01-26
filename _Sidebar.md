@@ -8,7 +8,7 @@
 # Get Started
 - [🤔](https://emojipedia.org/thinking-face/) [Defining the intents & entities](Defining-the-intents-and-entities)
 - [💬](https://emojipedia.org/speech-balloon/) [Building the dialogue flow](Building-the-dialogue-flow)
-- [Setting up the development environment](Setting-up-the-development-environment)
+-[⚙️](https://emojipedia.org/gear/)[Setting up the development environment](Setting-up-the-development-environment)
 - [Defining intents and entities in the nlu.yml](Defining-intents-and-entities-in-the-NLU.yml-file)
 - [Defining actions.py](Defining-actions.py-file)
 - [Defining the domain.yml](Defining-the-domain.yml)
