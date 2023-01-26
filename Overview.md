@@ -1,4 +1,4 @@
-# Introduction
+# 📣 Introduction
 * Introduce yourself and give a brief overview of what the video will cover.
 * Explain the importance of chatbots in today's world and the various industries they are used in.
 * Introduce Rasa as an open-source conversational AI framework that can be used to build chatbots.
