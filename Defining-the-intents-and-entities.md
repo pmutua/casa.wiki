@@ -1,4 +1,4 @@
-🔥Defining intents and entities is a crucial step in building a chatbot using Rasa, as it allows the chatbot to understand what the user is saying and respond accordingly.
+🔴 Defining intents and entities is a crucial step in building a chatbot using Rasa, as it allows the chatbot to understand what the user is saying and respond accordingly.
 
 When building a real estate agent bot as an example, you would likely want to include intents such as:
 
