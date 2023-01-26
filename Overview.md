@@ -9,7 +9,7 @@
 * Explain what intents and entities are and their significance in building a chatbot.
 * Show how to define intents and entities in Rasa using the NLU file.
 * Demonstrate how to test the intents and entities using the Rasa command line.
-# Building the dialogue flow
+# [💬](https://emojipedia.org/speech-balloon/) Building the dialogue flow
 * Explain how the dialogue flow works in Rasa and its significance in the chatbot.
 * Show how to build the dialogue flow using the Rasa Stories file.
 * Demonstrate how to test the dialogue flow using the Rasa command line.
