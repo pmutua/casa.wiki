@@ -1,10 +1,10 @@
 # Overview
 - 🔬 [Overview](Overview)
-- 🌟 [Bot potential features](Potential-features)
 
 # Introduction 
 - 🤖 [Importance of chatbots](The-importance-of-chatbots-in-today's-world)
 - [ℹ️](https://emojipedia.org/information/) [Rasa as an open source conversational AI framework](Rasa-as-an-open-source-conversational-AI-framework)
+- 🌟 [Bot potential features](Potential-features)
 # Get Started
 -  🔍 [Defining the intents & entities](Defining-the-intents-and-entities)
 - [💬](https://emojipedia.org/speech-balloon/) [Building the dialogue flow](Building-the-dialogue-flow)
