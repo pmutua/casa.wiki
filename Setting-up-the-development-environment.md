@@ -5,7 +5,7 @@
 </blockquote>
 
 
-## Creating a Virtual Environment and Activating it
+## [Creating a Virtual Environment and Activating it](https://rasa.com/docs/rasa/installation/environment-set-up)
 
 This is the first step in building a chatbot using Rasa. It involves installing Rasa and its dependencies on your machine.
 
@@ -62,7 +62,7 @@ source env/bin/activate
 
 ***
 
-# Installing RASA and it's dependencies 
+# [Installing RASA and it's dependencies](https://rasa.com/docs/rasa/installation/installing-rasa-open-source/) 
 
 1. Install Rasa: Once Python is installed, you can install Rasa using pip, the package installer for Python. Open the command prompt or terminal and run the following command:
 
