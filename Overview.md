@@ -1,27 +1,20 @@
 # 📣 Introduction
 * Importance of chatbots in today's world and the various industries they are used in.
 * Rasa as an open-source conversational AI framework that can be used to build chatbots.
-# [⚙️](https://emojipedia.org/gear/) Setting up the development environment
-* Explain how to install Rasa and its dependencies on your machine.
-* Show how to create a new Rasa project and explain the file structure.
-* Demonstrate how to test the installation by running a basic Rasa command.
-# 🔍 Defining the intents and entities
-* Explain what intents and entities are and their significance in building a chatbot.
-* Show how to define intents and entities in Rasa using the NLU file.
-* Demonstrate how to test the intents and entities using the Rasa command line.
-# [💬](https://emojipedia.org/speech-balloon/) Building the dialogue flow
-* Explain how the dialogue flow works in Rasa and its significance in the chatbot.
-* Show how to build the dialogue flow using the Rasa Stories file.
-* Demonstrate how to test the dialogue flow using the Rasa command line.
-# Integrating the chatbot with channels
-* Explain what channels are and the different types of channels available in Rasa.
-* Show how to integrate the chatbot with a specific channel, such as Facebook or Slack.
-* Demonstrate how to test the chatbot on the chosen channel.
-# Deploying the chatbot
-* Explain the different ways of deploying a Rasa chatbot.
-* Show how to deploy the chatbot on a cloud platform such as Heroku or AWS.
-* Demonstrate how to test the deployed chatbot.
-# Conclusion
-* Summarize the key points covered in the video.
-* Provide some additional resources for further learning.
-* Encourage viewers to try building their own chatbot using Rasa and ask them to share their experience in the comments.
+
+# [▶️](https://emojiguide.com/symbols/play-button/#:~:text=play%20button%20%E2%96%B6%EF%B8%8F&text=This%20emoji%20is%20used%20when,You%20probably%20did!) Get Started
+* 🔍 [Defining the intents & entities](https://github.com/pmutua/casa/wiki/Defining-the-intents-and-entities)
+* [💬](https://emojipedia.org/speech-balloon/) [Building the dialogue flow](https://github.com/pmutua/casa/wiki/Building-the-dialogue-flow)
+* [⚙️](https://emojipedia.org/gear/) [Setting up the development environment](https://github.com/pmutua/casa/wiki/Setting-up-the-development-environment)
+* 🔧 [Defining intents and entities in the nlu.yml](https://github.com/pmutua/casa/wiki/Defining-intents-and-entities-in-the-NLU.yml-file)
+
+* 🔧 [Defining actions.py](https://github.com/pmutua/casa/wiki/Defining-actions.py-file)
+
+* 🔧 [Defining the domain.yml](https://github.com/pmutua/casa/wiki/Defining-the-domain.yml)
+
+* 🔧 [Defining stories in the stories.yml](https://github.com/pmutua/casa/wiki/Defining-stories-in-the-stories.yml-file)
+
+* 🔧 [Defining rules.yml](https://github.com/pmutua/casa/wiki/Defining-rules.yml-file)
+*[ ⚙️](https://emojipedia.org/gear/) [Setting up the config.yml](https://github.com/pmutua/casa/wiki/Setting-up-the-config.yml-file)
+* 🔀 [Integrating the chatbot with channels](https://github.com/pmutua/casa/wiki/Defining-the-endpoints.yml-file)
+* [🚀](https://emojipedia.org/rocket/) [Deploying the chatbot](https://github.com/pmutua/casa/wiki/Deploying-the-chatbot)
