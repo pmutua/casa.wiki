@@ -114,12 +114,21 @@ class ActionGetAgentInfo(Action):
 
 class ActionGoodbye(Action):
     def name(self) -> Text:
+        """Return the name of the action"""
         return "action_goodbye"
 
     def run(self, dispatcher: CollectingDispatcher, tracker: Tracker, domain: Dict[Text, Any]) -> List[Dict[Text, Any]]:
-        """Say goodbye to the user"""
+        """Say goodbye to the user and return an empty list
+        Args:
+            dispatcher (CollectingDispatcher): the dispatcher which is used to send messages back to the user
+            tracker (Tracker): the state tracker for the current user
+            domain (Dict[Text, Any]): the bot's domain
+        Returns:
+            List[Dict[Text, Any]]: an empty list
+        """
         dispatcher.utter_template("utter_goodbye", tracker)
         return []
+
 
 
 
