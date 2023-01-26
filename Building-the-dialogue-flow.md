@@ -93,7 +93,7 @@ Also, it's important to keep testing the dialogue flow and making adjustments as
 
 I have created a decision tree for this chatbot, which you can find by following this [link](https://miro.com/app/board/uXjVPBpjCAs=/?share_link_id=9103851754).
 
-💡 A decision tree is a diagram that illustrates the possible outcomes of a series of related choices.
+💡A decision tree is a diagram that illustrates the possible outcomes of a series of related choices.
 
 
 [ ![](https://miro.com/app/board/uXjVPBpjCAs=/?share_link_id=9103851754) ](https://miro.com/app/board/uXjVPBpjCAs=/?share_link_id=9103851754)
