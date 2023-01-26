@@ -1,6 +1,3 @@
-# Overview
-- 🔬 [Overview](Overview)
-
 # Introduction 
 - 🤖 [Importance of chatbots](The-importance-of-chatbots-in-today's-world)
 - [ℹ️](https://emojipedia.org/information/) [Rasa as an open source conversational AI framework](Rasa-as-an-open-source-conversational-AI-framework)
