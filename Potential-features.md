@@ -1,5 +1,3 @@
-# Features 
-
 Here are some potential features that could be included in an AI-powered property agent assistant chatbot:
 
 * **Property search**: The chatbot should be able to search and filter properties based on criteria such as location, price, number of bedrooms and bathrooms, etc.
