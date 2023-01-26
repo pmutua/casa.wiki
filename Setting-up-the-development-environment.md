@@ -1,35 +1,95 @@
-Setting up the development environment is the first step in building a chatbot using Rasa. It involves installing Rasa and its dependencies on your machine.
+# Setup
+[❗](https://emojipedia.org/exclamation-mark/)[❗](https://emojipedia.org/exclamation-mark/)[❗](https://emojipedia.org/exclamation-mark/) **Prerequisite**: You need to have Python installed in your machine. If you don't have Python got to [python.org](https://www.python.org/). Install only versions **3.7**, **3.8** , **3.9**  and **3.10**
 
-Here are the detailed steps to set up the development environment:
+<blockquote>Currently, rasa supports the following Python versions: 3.7 , 3.8 , 3.9 and 3.10 . Note that Python 3.10 is not currently supported for rasa installations on Apple Silicon. The blocker consists of current inability to update to Tensorflow version >= 2.10. x which is pending the resolution of a Tensorflow bug.
+</blockquote>
 
-1. Install Python: Rasa is written in Python, so you will need to have Python installed on your machine. You can download the latest version of Python from the official website.
 
-2. Install Rasa: Once Python is installed, you can install Rasa using pip, the package installer for Python. Open the command prompt or terminal and run the following command:
+## Creating a Virtual Environment and Activating it
+
+This is the first step in building a chatbot using Rasa. It involves installing Rasa and its dependencies on your machine.
+
+Before we get started, please navigate to your working space and create a folder with a name of your choice, for example 'chatbots'.
+
+Then, create a virtual environment inside the folder. However, first, you need to navigate to the created folder, for example, by using the command `cd chatbots`.
+
+Then, run the following command to create the virtual environment. [Learn About Python Virtual Environment](https://realpython.com/lessons/creating-virtual-environment/)
+
+***
+
+<br/>
+
+<img align="left" src="https://user-images.githubusercontent.com/16241851/214778830-4ef397c0-7052-45e6-9631-65a6cca7b21e.png" width="40" height="40"/>**Windows users instructions**
+
+<br/>
+
+```
+python3 -m venv env
+
+# OR
+
+python -m venv env
+
+# Then run 
+
+env\Scripts\activate
+
+# Your environment is activated you can now install the rasa library 
+# If you want to deactivate the environment run `deactivate`
+```
+<br/>
+
+<img align="left" src="https://user-images.githubusercontent.com/16241851/214779694-c8a546dd-5b95-466c-9ff8-b370a19fae1d.png" width="40" height="40"/><img align="left" src="https://user-images.githubusercontent.com/16241851/214779999-a8618078-6c9b-4ddc-a349-08c08e23ddc8.png" width="40" height="40"/>**MACOSX & Linux users instructions**
+
+<br/>
+
+```
+python3 -m venv env 
+
+# OR 
+
+python -m venv env
+
+# The you run the following command to activate environment
+
+```python
+source env/bin/activate
+
+# Your environment is activated you can now install the rasa library 
+# If you want to deactivate the environment run `deactivate`
+
+```
+
+***
+
+# Installing RASA and it's dependencies 
+
+1. Install Rasa: Once Python is installed, you can install Rasa using pip, the package installer for Python. Open the command prompt or terminal and run the following command:
 
     ```shell
           pip install rasa
     ```
 
-3. Install Rasa NLU and Rasa Core: Rasa has two main modules, Rasa NLU and Rasa Core. Rasa NLU handles natural language understanding, while Rasa Core handles dialogue management. To install them, run the following commands:
+2. Install Rasa NLU and Rasa Core: Rasa has two main modules, Rasa NLU and Rasa Core. Rasa NLU handles natural language understanding, while Rasa Core handles dialogue management. To install them, run the following commands:
     ```shell
        pip install rasa_nlu
        pip install rasa_core
     ```
-4. Install **Spacy:** __Rasa NLU uses Spacy as the default backend for natural language understanding__. To install **Spacy**, run the following command:
+3. Install **Spacy:** __Rasa NLU uses Spacy as the default backend for natural language understanding__. To install **Spacy**, run the following command:
     ```shell
        pip install spacy
     ```
-5. Download the Spacy language model: To use **Spacy** for natural language understanding, you will need to download the Spacy language model for your desired language. For example, to download the English language model, run the following command:
+4. Download the Spacy language model: To use **Spacy** for natural language understanding, you will need to download the Spacy language model for your desired language. For example, to download the English language model, run the following command:
      ```shell
      python -m spacy download en_core_web_md
      ```
-6. Create a new Rasa project: After installing Rasa and its dependencies, you can create a new Rasa project by running the following command:
+5. Create a new Rasa project: After installing Rasa and its dependencies, you can create a new Rasa project by running the following command:
     ```shell
         rasa init
     ```
-7. This command will create a new directory with the basic file structure for a Rasa project, including the config file, NLU file, stories file, and domain file.
+6. This command will create a new directory with the basic file structure for a Rasa project, including the config file, NLU file, stories file, and domain file.
 
-8. Test the installation: To test the installation, you can run the following command:
+7. Test the installation: To test the installation, you can run the following command:
    ```shell
       rasa shell
    ```
