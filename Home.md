@@ -26,7 +26,7 @@ If you like ❤️ this support 🤗 me by sharing the repository link and give 
 * 🔧 [Defining stories in the stories.yml](https://github.com/pmutua/casa/wiki/Defining-stories-in-the-stories.yml-file)
 
 * 🔧 [Defining rules.yml](https://github.com/pmutua/casa/wiki/Defining-rules.yml-file)
-*[ ⚙️](https://emojipedia.org/gear/) [Setting up the config.yml](https://github.com/pmutua/casa/wiki/Setting-up-the-config.yml-file)
+* [🛠️](https://emojipedia.org/hammer-and-wrench/) [Setting up the config.yml](https://github.com/pmutua/casa/wiki/Setting-up-the-config.yml-file)
 * 🔀 [Integrating the chatbot with channels](https://github.com/pmutua/casa/wiki/Defining-the-endpoints.yml-file)
 * [🚀](https://emojipedia.org/rocket/) [Deploying the chatbot](https://github.com/pmutua/casa/wiki/Deploying-the-chatbot)
 
