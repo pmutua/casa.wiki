@@ -1,5 +1,7 @@
 # Overview
 - [Overview](Overview)
+- [Bot potential features](Potential-features)
+
 # Introduction 
 - [The importance of chatbots in today's world](The-importance-of-chatbots-in-today's-world)
 - [Rasa as an open source conversational AI framework](Rasa-as-an-open-source-conversational-AI-framework)
