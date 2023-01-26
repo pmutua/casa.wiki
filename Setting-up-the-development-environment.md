@@ -62,7 +62,7 @@ source env/bin/activate
 
 ***
 
-# [Installing RASA and it's dependencies](https://rasa.com/docs/rasa/installation/installing-rasa-open-source/) 
+# [📦](https://emojipedia.org/package/)[Installing RASA and it's dependencies](https://rasa.com/docs/rasa/installation/installing-rasa-open-source/) 
 
 1. Install Rasa: Once Python is installed, you can install Rasa using pip, the package installer for Python. Open the command prompt or terminal and run the following command:
 
