@@ -5,7 +5,7 @@
 </blockquote>
 
 
-## [Creating a Virtual Environment and Activating it](https://rasa.com/docs/rasa/installation/environment-set-up)
+## 🛠️ [Creating a Virtual Environment and Activating it](https://rasa.com/docs/rasa/installation/environment-set-up)
 
 This is the first step in building a chatbot using Rasa. It involves installing Rasa and its dependencies on your machine.
 
