@@ -47,7 +47,7 @@ Make sure the Microsoft VC++ Compiler is installed, so python can compile any de
 `C:\> pip3 install -U pip`
 
 
-### [⚠️](https://emojipedia.org/warning/#:~:text=Emoji%20Meaning,to%20BeReal%20%E2%9A%A0%EF%B8%8F%22%20push%20notification.) [If your Macbook uses M1 / M2 processors (Apple Silicon) follow the steps to Installing Rasa in this link](https://github.com/pmutua/casa/wiki/M1-Macbook-click-on-this-link-and-follow-the-steps-to-Installing-Rasa)
+### [⚠️](https://emojipedia.org/warning/#:~:text=Emoji%20Meaning,to%20BeReal%20%E2%9A%A0%EF%B8%8F%22%20push%20notification.)[If your Macbook uses M1 / M2 processors (Apple Silicon) follow the steps to Installing Rasa in this link](https://github.com/pmutua/casa/wiki/M1-M2-processors--Macbook-steps-to-Installing-Rasa)
 
 
 # Virtual Environment Setup[#](https://rasa.com/docs/rasa/installation/environment-set-up#2-virtual-environment-setup)
