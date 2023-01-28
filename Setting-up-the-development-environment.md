@@ -1,4 +1,9 @@
+
+
+
+
 # 1. Python Environment Setup[#](https://rasa.com/docs/rasa/installation/environment-set-up#1-python-environment-setup)
+
 Check if your Python environment is already configured:
 
 ```shell
@@ -44,6 +49,15 @@ Once you're done, you can install Python3.
 Make sure the Microsoft VC++ Compiler is installed, so python can compile any dependencies. You can get the compiler from [Visual Studio](https://visualstudio.microsoft.com/visual-cpp-build-tools/). Download the installer and select VC++ Build tools in the list.Install [Python 3](https://www.python.org/downloads/windows/) (64-bit version) for Windows.
 
 `C:\> pip3 install -U pip`
+
+
+### [ONLY FOR M1 Macbook Users][An Unofficial Guide to Installing Rasa on an M1 Macbook](https://forum.rasa.com/t/an-unofficial-guide-to-installing-rasa-on-an-m1-macbook/51342)
+
+Because Rasa uses Tensorflow users have been experiencing some pip-related hardship getting installations to work on the new apple M1 macbooks.
+This is a temporary workaround for the situation, but it’s important to emphasis that this workaround is very much temporary.
+Hopefully, [these steps won’t be needed in the future when the Tensorflow/pip incompatibilities are adressed](https://forum.rasa.com/t/an-unofficial-guide-to-installing-rasa-on-an-m1-macbook/51342).
+
+
 
 
 # Virtual Environment Setup[#](https://rasa.com/docs/rasa/installation/environment-set-up#2-virtual-environment-setup)
