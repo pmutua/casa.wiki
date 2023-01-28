@@ -112,13 +112,16 @@ CMD ["run", "--enable-api", "port", "8080"]
 
 
 ```
-### Build the Docker image
+### Step 3. Build the Docker image
 
-   This will take a while so be patient here is the syntax command `docker build -t <image_name>:<version> .`
+   The syntax command `docker build -t <image_name>:<version> .`
 
    Run the following: `docker build -t casa:v1 .`
 
 **Example output after running command**
+
+This will take a while so be patient [😉](https://emojipedia.org/winking-face/#:~:text=Emoji%20Meaning&text=May%20signal%20a%20joke%2C%20flirtation,emoticon.)
+
 <img width="1078" alt="Screenshot 2023-01-28 at 15 56 27" src="https://user-images.githubusercontent.com/16241851/215267568-77c4c87d-4ecd-45e8-86e2-f226659fa912.png">
 
   
