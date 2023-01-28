@@ -1,7 +1,3 @@
-
-
-
-
 # 1. Python Environment Setup[#](https://rasa.com/docs/rasa/installation/environment-set-up#1-python-environment-setup)
 
 Check if your Python environment is already configured:
@@ -51,7 +47,7 @@ Make sure the Microsoft VC++ Compiler is installed, so python can compile any de
 `C:\> pip3 install -U pip`
 
 
-### [If you have M1 Macbook click on this link and follow the steps to Installing Rasa](https://forum.rasa.com/t/an-unofficial-guide-to-installing-rasa-on-an-m1-macbook/51342)
+### [If you are using M1 Macbook click on this link and follow the steps to Installing Rasa](https://forum.rasa.com/t/an-unofficial-guide-to-installing-rasa-on-an-m1-macbook/51342)
 
 Because Rasa uses Tensorflow users have been experiencing some pip-related hardship getting installations to work on the new apple M1 macbooks.
 This is a temporary workaround for the situation, but it’s important to emphasis that this workaround is very much temporary.
