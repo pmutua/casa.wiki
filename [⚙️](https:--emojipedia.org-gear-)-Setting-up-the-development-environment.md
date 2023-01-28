@@ -1,6 +1,4 @@
-# [⚙️](https://emojipedia.org/gear/) Setup
-
-## 1. Python Environment Setup[#](https://rasa.com/docs/rasa/installation/environment-set-up#1-python-environment-setup)
+# 1. Python Environment Setup[#](https://rasa.com/docs/rasa/installation/environment-set-up#1-python-environment-setup)
 
 Check if your Python environment is already configured:
 
@@ -48,7 +46,7 @@ Make sure the Microsoft VC++ Compiler is installed, so python can compile any de
 `C:\> pip3 install -U pip`
 
 
-## Virtual Environment Setup[#](https://rasa.com/docs/rasa/installation/environment-set-up#2-virtual-environment-setup)
+# Virtual Environment Setup[#](https://rasa.com/docs/rasa/installation/environment-set-up#2-virtual-environment-setup)
 
 This step is optional, but we strongly recommend isolating python projects using virtual environments. Tools like [virtualenv](https://virtualenv.pypa.io/en/latest/) and [virtualenvwrapper](https://virtualenvwrapper.readthedocs.io/en/latest/) provide isolated Python environments, which are cleaner than installing packages system-wide (as they prevent dependency conflicts). They also let you install packages without root privileges.
 
