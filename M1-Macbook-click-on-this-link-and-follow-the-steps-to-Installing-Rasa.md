@@ -21,9 +21,10 @@ sh ~/Downloads/Miniforge3-MacOSX-arm64.sh
 source ~/miniforge3/bin/activate
 ```
 
-This will activate an environment that is maintained by conda. That means that conda is able to handle our Tensorflow dependencies from here on. Conda does not work with requirements.txt files that you may be familiar with from pip. Instead we will use a `env.yml` file. Here’s the one that will use:
+This will activate an environment that is maintained by [conda](https://docs.conda.io/en/latest/). That means that [conda](https://docs.conda.io/en/latest/) is able to handle our Tensorflow dependencies from here on. Conda does not work with `requirements.txt` files that you may be familiar with from pip. Instead we will use a `env_rasa2-8.yml` file. Here’s the one that will use:
 
 ```yaml
+# https://forum.rasa.com/t/an-unofficial-guide-to-installing-rasa-on-an-m1-macbook/51342
 channels:
   - apple
   - conda-forge
@@ -31,7 +32,7 @@ channels:
 dependencies:
   - python==3.8.12
   - dask==2021.11.2
-  - tensorflow-deps==2.6.0
+  - tensorflow-deps==2.7.0
   - numpy>=1.19.2,<1.20.0
   - scipy>=1.4.1,<1.8.0
   - scikit-learn>=0.22,<0.25
@@ -143,11 +144,11 @@ dependencies:
       - ruamel.yaml==0.16.13
       - ruamel.yaml.clib==0.2.2
       - s3transfer==0.5.0
-      - sanic==21.6.0
-      - sanic-jwt==1.7.0
-      - sanic-plugin-toolkit==1.2.1
-      - sanic-routing==0.7.0
-      - sanic-cors==1.0.0
+      - sanic==20.9.1
+      - Sanic-Cors==0.10.0.post3
+      - sanic-jwt==1.6.0
+      - Sanic-Plugins-Framework==0.9.5
+      - sanic-routing==0.7.2
       - sentry-sdk==1.3.1
       - shellingham==1.4.0
       - simple-image-download==0.2
@@ -159,10 +160,10 @@ dependencies:
       - tabulate==0.8.9
       - tarsafe==0.0.3
       - tensorboard==2.7.0
-      - tensorflow-estimator==2.6.0
+      - tensorflow-estimator==2.7.0
       - tensorflow-hub==0.12.0
-      - tensorflow-macos==2.6.0
-      - tensorflow-metal==0.3.0
+      - tensorflow-macos==2.7.0
+      # - tensorflow-metal==0.3.0
       - tensorflow-probability==0.13.0
       - termcolor==1.1.0
       - terminaltables==3.1.10
@@ -179,40 +180,29 @@ dependencies:
       - wcwidth==0.2.5
       - webencodings==0.5.1
       - webexteamssdk==1.6
-      - websockets==9.1
+      - websockets==8.1
       - zict==2.0.0
       - requests-toolbelt==0.9.1
       - requests==2.26.0
       - requests-oauthlib==1.3.0
       - requests-toolbelt==0.9.1
 
+
+
 ```
-Given such an `env.yml` file, we can create a new environment. We’ll use the rasatest name for the environment.
+Given such an `env_rasa2-8.yml` file, we can create a new environment. We’ll use the `rasa2-8` name for the environment.
 
-`conda env create -v --name rasatest -f env.yml`
-
-
-If you want to re-install for some reason run : `conda update -n base -c defaults conda` otherwise skip this part.
+`conda env create -v --name rasa2-8 -f env_rasa2-8.yml`
 
 Once these dependencies are installed we can active our environment.
 
-`conda activate rasatest`
+`conda activate rasa2-8`
 
-Resources: [Using the activated environment to install dependencies](https://stackoverflow.com/questions/58272405/how-to-install-packages-from-yaml-file-in-conda).
 
 # Step Three: Rasa
 At the time of writing this tutorial you’ll need to install the Rasa dependencies manually from git. The versions shown below have been tested beforehand and seem to work!
 
 ```shell
-pip install git+https://github.com/vpol/text.git --no-deps
-pip install git+https://github.com/RasaHQ/rasa-sdk@3.0.2 --no-deps
-pip install git+https://github.com/RasaHQ/rasa.git@3.0.4 --no-deps
-Once that is finished you should be able to run Rasa!
-
-# If you face an issue with installation above you can run the following instructions:
-
-conda env create -v --name rasa2-8 -f env_rasa2-8.yml
-pip install git+https://github.com/vpol/text.git --no-deps
 pip install git+https://github.com/RasaHQ/rasa-sdk@2.8.0 --no-deps
 pip install git+https://github.com/RasaHQ/rasa@2.8.27 --no-deps
 
