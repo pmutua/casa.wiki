@@ -90,7 +90,7 @@ Once you have completed these steps, you should have a working development envir
 Create the file in the root directory ie. `casa/Dockerfile`
 
 
-### Step 2. Add instrusctions in the `Dockerfile`: 
+### Step 2. Add instructions in the `Dockerfile`: 
 
 ```Dockerfile
 
