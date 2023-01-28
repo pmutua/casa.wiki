@@ -70,13 +70,15 @@ python3 -m venv env
 
 python -m venv env
 
-# Then run 
-
-env\Scripts\activate
-
-# Your environment is activated you can now install the rasa library 
-# If you want to deactivate the environment run `deactivate`
 ```
+
+Then run 
+
+`env\Scripts\activate`
+
+Your environment is activated you can now install the rasa library 
+If you want to deactivate the environment run `deactivate`
+
 <br/>
 
 <img align="left" src="https://user-images.githubusercontent.com/16241851/214779694-c8a546dd-5b95-466c-9ff8-b370a19fae1d.png" width="40" height="40"/><img align="left" src="https://user-images.githubusercontent.com/16241851/214779999-a8618078-6c9b-4ddc-a349-08c08e23ddc8.png" width="40" height="40"/>**MACOSX & Linux users instructions**
@@ -90,15 +92,14 @@ python3 -m venv env
 
 python -m venv env
 
-# The you run the following command to activate environment
-
-```python
-source env/bin/activate
-
-# Your environment is activated you can now install the rasa library 
-# If you want to deactivate the environment run `deactivate`
-
 ```
+
+The you run the following command to activate environment
+
+`source env/bin/activate`
+
+Your environment is activated you can now install the rasa library 
+If you want to deactivate the environment run `deactivate`
 
 ***
 
@@ -106,9 +107,9 @@ source env/bin/activate
 
 Install [📦Rasa](https://emojipedia.org/package/) [Installing RASA and it's dependencies](https://rasa.com/docs/rasa/installation/installing-rasa-open-source/) : Once Python is installed, you can install Rasa using pip, the package installer for Python. Open the command prompt or terminal and run the following command:
 
-    ```shell
-          pip install rasa
-    ```
+```shell
+   pip install rasa
+```
 
 This is a special case for [Apple machine that has M1 / M2 chipset](https://rasa.com/docs/rasa/installation/environment-set-up) Run:
 
