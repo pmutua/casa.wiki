@@ -85,8 +85,12 @@ Once you have completed these steps, you should have a working development envir
 
 # Deploy to Docker 
 
-### Step 1. Create a new file named `Dockerfile` in the root directory ie. `casa/Dockerfile`.
-### Step 2. Add the following in the `Dockerfile`: 
+### Step 1. Create a new file in the root directory
+
+Create the file in the root directory ie. `casa/Dockerfile`
+
+
+### Step 2. Add instrusctions in the `Dockerfile`: 
 
 ```Dockerfile
 
