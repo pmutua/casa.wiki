@@ -195,6 +195,8 @@ Once these dependencies are installed we can active our environment.
 
 `conda activate rasatest`
 
+Resources: [Using the activated environment to install dependencies](https://stackoverflow.com/questions/58272405/how-to-install-packages-from-yaml-file-in-conda).
+
 # Step Three: Rasa
 At the time of writing this tutorial you’ll need to install the Rasa dependencies manually from git. The versions shown below have been tested beforehand and seem to work!
 
