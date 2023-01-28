@@ -186,12 +186,7 @@ This will take a while so be patient [😉](https://emojipedia.org/winking-face/
 <img width="1078" alt="Screenshot 2023-01-28 at 15 56 27" src="https://user-images.githubusercontent.com/16241851/215267568-77c4c87d-4ecd-45e8-86e2-f226659fa912.png">
 
   
-[Resources](https://rasa.com/docs/rasa/docker/deploying-in-docker-compose/)
+[Other Resources](https://rasa.com/docs/rasa/docker/deploying-in-docker-compose/)
 
 
-
-
-
-
-
-4. 
+ 
