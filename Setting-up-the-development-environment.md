@@ -67,10 +67,6 @@ This step is optional, but we strongly recommend isolating python projects using
 ```
 python3 -m venv env
 
-# OR
-
-python -m venv env
-
 ```
 
 Then run 
@@ -88,10 +84,6 @@ If you want to deactivate the environment run `deactivate`
 
 ```
 python3 -m venv env 
-
-# OR 
-
-python -m venv env
 
 ```
 
