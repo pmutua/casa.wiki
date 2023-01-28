@@ -75,8 +75,6 @@ source env/bin/activate
         rasa init
     ```
 
-    ```shell
-    ```
 3. This command will create a new directory with the basic file structure for a Rasa project, including the config file, NLU file, stories file, and domain file.
 
 4. Test the installation: To test the installation, you can run the following command:
