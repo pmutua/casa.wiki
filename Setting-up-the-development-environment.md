@@ -137,7 +137,7 @@ This command will start the Rasa shell, which allows you to test the chatbot and
 
 Once you have completed these steps, you should have a working development environment for building a chatbot using Rasa. Remember to keep your packages up-to-date to have the latest features and bug fixes.
 
-## Deploy to Docker 
+## [OPTIONAL] Deploy to Docker 
 
 ### Step 1. Create a new file in the root directory
 
