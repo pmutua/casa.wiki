@@ -70,26 +70,13 @@ source env/bin/activate
           pip install rasa
     ```
 
-2. Install Rasa NLU and Rasa Core: Rasa has two main modules, Rasa NLU and Rasa Core. Rasa NLU handles natural language understanding, while Rasa Core handles dialogue management. To install them, run the following commands:
-    ```shell
-       pip install rasa_nlu
-       pip install rasa_core
-    ```
-3. Install **Spacy:** __Rasa NLU uses Spacy as the default backend for natural language understanding__. To install **Spacy**, run the following command:
-    ```shell
-       pip install spacy
-    ```
-4. Download the Spacy language model: To use **Spacy** for natural language understanding, you will need to download the Spacy language model for your desired language. For example, to download the English language model, run the following command:
-     ```shell
-     python -m spacy download en_core_web_md
-     ```
-5. Create a new Rasa project: After installing Rasa and its dependencies, you can create a new Rasa project by running the following command:
+2. Create a new Rasa project: After installing Rasa and its dependencies, you can create a new Rasa project by running the following command:
     ```shell
         rasa init
     ```
-6. This command will create a new directory with the basic file structure for a Rasa project, including the config file, NLU file, stories file, and domain file.
+3. This command will create a new directory with the basic file structure for a Rasa project, including the config file, NLU file, stories file, and domain file.
 
-7. Test the installation: To test the installation, you can run the following command:
+4. Test the installation: To test the installation, you can run the following command:
    ```shell
       rasa shell
    ```
