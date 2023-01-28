@@ -1,5 +1,4 @@
 # 1. Python Environment Setup[#](https://rasa.com/docs/rasa/installation/environment-set-up#1-python-environment-setup)
-
 Check if your Python environment is already configured:
 
 ```shell
