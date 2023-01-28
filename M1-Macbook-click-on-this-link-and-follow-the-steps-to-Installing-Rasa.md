@@ -191,6 +191,9 @@ Given such an `env.yml` file, we can create a new environment. We’ll use the r
 
 `conda env create -v --name rasatest -f env.yml`
 
+
+If you want to re-install for some reason run : `conda update -n base -c defaults conda`
+
 Once these dependencies are installed we can active our environment.
 
 `conda activate rasatest`
