@@ -36,7 +36,8 @@ Once you're done, you can install Python3.
 ```shell
 
    brew update
-   brew install python
+   brew install pyenv
+   pyenv install 3.8
 ```
 
 **Windows**
@@ -103,21 +104,23 @@ If you want to deactivate the environment run `deactivate`
 
 ***
 
-### Install the Rasa Dependency in the virtual environment
+## Installing the Rasa
+
+[⚠️](https://emojipedia.org/warning/#:~:text=Emoji%20Meaning,to%20BeReal%20%E2%9A%A0%EF%B8%8F%22%20push%20notification.) First make sure your pip version is up to date:
+
+```shell
+  pip3 install -U pip
+```
+
+
 
 Install [📦Rasa](https://emojipedia.org/package/) [Installing RASA and it's dependencies](https://rasa.com/docs/rasa/installation/installing-rasa-open-source/) : Once Python is installed, you can install Rasa using pip, the package installer for Python. Open the command prompt or terminal and run the following command:
 
 ```shell
-   pip install rasa
+   pip3 install rasa
 ```
 
-This is a special case for [Apple machine that has M1 / M2 chipset](https://rasa.com/docs/rasa/installation/environment-set-up) Run:
-
-
-
-
-
-### Generate default project files and folders 
+## Generate default project files and folders 
 
 Create a new Rasa project: After installing Rasa and its dependencies, you can create a new Rasa project by running the following command:
     ```shell
@@ -126,7 +129,7 @@ Create a new Rasa project: After installing Rasa and its dependencies, you can c
 
 This command will create a new directory with the basic file structure for a Rasa project, including the config file, NLU file, stories file, and domain file.
 
-4. Test the installation: To test the installation, you can run the following command:
+## Test the installation: To test the installation, you can run the following command:
    ```shell
       rasa shell
    ```
@@ -134,7 +137,7 @@ This command will start the Rasa shell, which allows you to test the chatbot and
 
 Once you have completed these steps, you should have a working development environment for building a chatbot using Rasa. Remember to keep your packages up-to-date to have the latest features and bug fixes.
 
-# Deploy to Docker 
+## Deploy to Docker 
 
 ### Step 1. Create a new file in the root directory
 
