@@ -164,6 +164,10 @@ CMD ["run", "--enable-api", "port", "8080"]
 ```
 ### Step 3. Build the Docker image
 
+<blockquote>
+You cannot run Rasa in a Docker container on Apple Silicon, only native installations currently work. An installation in docker requires support for Ubuntu aarch64 which the current tensorflow version 2.8 does not provide - only MacOS is supported as an operating system running on aarch64. Rasa team expects a future upgrade of Tensorflow to allow Apple Silicon users to run Rasa inside of Docker.
+</blockquote>
+
    The syntax command `docker build -t <image_name>:<version> .`
 
    Run the following: `docker build -t casa:v1 .`
