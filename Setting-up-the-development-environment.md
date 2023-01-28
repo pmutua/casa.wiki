@@ -58,7 +58,7 @@ source env/bin/activate
 
 ***
 
-# Install the Rasa Dependency in the virtual environment
+### Install the Rasa Dependency in the virtual environment
 
 Install [📦Rasa](https://emojipedia.org/package/) [Installing RASA and it's dependencies](https://rasa.com/docs/rasa/installation/installing-rasa-open-source/) : Once Python is installed, you can install Rasa using pip, the package installer for Python. Open the command prompt or terminal and run the following command:
 
@@ -66,7 +66,7 @@ Install [📦Rasa](https://emojipedia.org/package/) [Installing RASA and it's de
           pip install rasa
     ```
 
-# Generate default project files and folders 
+### Generate default project files and folders 
 
 Create a new Rasa project: After installing Rasa and its dependencies, you can create a new Rasa project by running the following command:
     ```shell
