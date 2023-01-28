@@ -209,3 +209,5 @@ python -m rasa init
 python -m rasa train
 
 ```
+
+[Reference](https://forum.rasa.com/t/an-unofficial-guide-to-installing-rasa-on-an-m1-macbook/51342)
