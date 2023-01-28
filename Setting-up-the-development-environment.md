@@ -47,21 +47,14 @@ Make sure the Microsoft VC++ Compiler is installed, so python can compile any de
 `C:\> pip3 install -U pip`
 
 
-### [If you are using M1 Macbook click on this link and follow the steps to Installing Rasa](https://forum.rasa.com/t/an-unofficial-guide-to-installing-rasa-on-an-m1-macbook/51342)
-
-Because Rasa uses Tensorflow users have been experiencing some pip-related hardship getting installations to work on the new apple M1 macbooks.
-This is a temporary workaround for the situation, but it’s important to emphasis that this workaround is very much temporary.
-Hopefully, these steps won’t be needed in the future when the Tensorflow/pip incompatibilities are adressed.
-
-
+### [⚠️](https://emojipedia.org/warning/#:~:text=Emoji%20Meaning,to%20BeReal%20%E2%9A%A0%EF%B8%8F%22%20push%20notification.) [If you are using M1 Macbook follow the steps to Installing Rasa in this link](https://github.com/pmutua/casa/wiki/M1-Macbook-click-on-this-link-and-follow-the-steps-to-Installing-Rasa)
 
 
 # Virtual Environment Setup[#](https://rasa.com/docs/rasa/installation/environment-set-up#2-virtual-environment-setup)
 
 This step is optional, but we strongly recommend isolating python projects using virtual environments. Tools like [virtualenv](https://virtualenv.pypa.io/en/latest/) and [virtualenvwrapper](https://virtualenvwrapper.readthedocs.io/en/latest/) provide isolated Python environments, which are cleaner than installing packages system-wide (as they prevent dependency conflicts). They also let you install packages without root privileges.
 
-
-[⚠️](https://emojipedia.org/warning/#:~:text=Emoji%20Meaning,to%20BeReal%20%E2%9A%A0%EF%B8%8F%22%20push%20notification.) We will need to install the virtual environment so that we generate the default folders and files for the bot. 
+We will need to install the virtual environment so that we generate the default folders and files for the bot. 
 
 ***
 
