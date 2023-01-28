@@ -4,8 +4,10 @@
 1. [Python](python.org) If you don't have Python got to [python.org](https://www.python.org/). Install only versions **3.7**, **3.8** , **3.9**  and **3.10**
 2. [Docker](https://docs.docker.com/desktop/)
 
-<blockquote>Currently, rasa supports the following Python versions: 3.7 , 3.8 , 3.9 and 3.10 . Note that Python 3.10 is not currently supported for rasa installations on Apple Silicon. The blocker consists of current inability to update to Tensorflow version >= 2.10. x which is pending the resolution of a Tensorflow bug. [References](https://rasa.com/docs/rasa/installation/environment-set-up)
+<blockquote>Currently, rasa supports the following Python versions: 3.7 , 3.8 , 3.9 and 3.10 . Note that Python 3.10 is not currently supported for rasa installations on Apple Silicon. The blocker consists of current inability to update to Tensorflow version >= 2.10. x which is pending the resolution of a Tensorflow bug. 
 </blockquote>
+
+[ℹ️](https://emojipedia.org/information/) [Follow this link to leanr more](https://rasa.com/docs/rasa/installation/environment-set-up)
 
 [⚠️](https://emojipedia.org/warning/#:~:text=Emoji%20Meaning,to%20BeReal%20%E2%9A%A0%EF%B8%8F%22%20push%20notification.) We will need to install the virtual environment so that we generate the default folders and files for the bot. 
 
