@@ -51,11 +51,11 @@ Make sure the Microsoft VC++ Compiler is installed, so python can compile any de
 `C:\> pip3 install -U pip`
 
 
-### [ONLY FOR M1 Macbook Users][An Unofficial Guide to Installing Rasa on an M1 Macbook](https://forum.rasa.com/t/an-unofficial-guide-to-installing-rasa-on-an-m1-macbook/51342)
+### [If you have M1 Macbook follow these steps Guide to Installing Rasa](https://forum.rasa.com/t/an-unofficial-guide-to-installing-rasa-on-an-m1-macbook/51342)
 
 Because Rasa uses Tensorflow users have been experiencing some pip-related hardship getting installations to work on the new apple M1 macbooks.
 This is a temporary workaround for the situation, but it’s important to emphasis that this workaround is very much temporary.
-Hopefully, [these steps won’t be needed in the future when the Tensorflow/pip incompatibilities are adressed](https://forum.rasa.com/t/an-unofficial-guide-to-installing-rasa-on-an-m1-macbook/51342).
+Hopefully, these steps won’t be needed in the future when the Tensorflow/pip incompatibilities are adressed.
 
 
 
