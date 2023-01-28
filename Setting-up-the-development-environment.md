@@ -7,7 +7,7 @@
 </blockquote>
 
 
-[⚠️](https://emojipedia.org/warning/#:~:text=Emoji%20Meaning,to%20BeReal%20%E2%9A%A0%EF%B8%8F%22%20push%20notification.) We will need to install the virtual environment so that we generate the default folders and files for the bot.
+[⚠️](https://emojipedia.org/warning/#:~:text=Emoji%20Meaning,to%20BeReal%20%E2%9A%A0%EF%B8%8F%22%20push%20notification.) We will need to install the virtual environment so that we generate the default folders and files for the bot. 
 
 ***
 
