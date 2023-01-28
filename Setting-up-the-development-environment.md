@@ -1,7 +1,8 @@
 # [⚙️](https://emojipedia.org/gear/) Setup
-[❗](https://emojipedia.org/exclamation-mark/)[❗](https://emojipedia.org/exclamation-mark/)[❗](https://emojipedia.org/exclamation-mark/) **Prerequisite**: 
+
+**Prerequisites**: 
 1. [Python](python.org) If you don't have Python got to [python.org](https://www.python.org/). Install only versions **3.7**, **3.8** , **3.9**  and **3.10**
-2. [Docker](https://docs.docker.com/desktop/) **Optional**
+2. [Docker](https://docs.docker.com/desktop/)
 
 <blockquote>Currently, rasa supports the following Python versions: 3.7 , 3.8 , 3.9 and 3.10 . Note that Python 3.10 is not currently supported for rasa installations on Apple Silicon. The blocker consists of current inability to update to Tensorflow version >= 2.10. x which is pending the resolution of a Tensorflow bug.
 </blockquote>
