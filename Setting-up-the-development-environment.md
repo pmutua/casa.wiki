@@ -1,13 +1,57 @@
 # [⚙️](https://emojipedia.org/gear/) Setup
 
-**Prerequisites**: 
-1. [Python](python.org) If you don't have Python got to [python.org](https://www.python.org/). Install only versions **3.7**, **3.8** , **3.9**  and **3.10**
-2. [Docker](https://docs.docker.com/desktop/)
+## 1. Python Environment Setup[#](https://rasa.com/docs/rasa/installation/environment-set-up#1-python-environment-setup)
 
+Check if your Python environment is already configured:
+
+```shell
+
+   python3 --version
+   pip3 --version
+
+```
+
+**Python 3 supported versions**
 <blockquote>Currently, rasa supports the following Python versions: 3.7 , 3.8 , 3.9 and 3.10 . Note that Python 3.10 is not currently supported for rasa installations on Apple Silicon. The blocker consists of current inability to update to Tensorflow version >= 2.10. x which is pending the resolution of a Tensorflow bug. 
 </blockquote>
 
-[ℹ️](https://emojipedia.org/information/) [Follow this link to learn more](https://rasa.com/docs/rasa/installation/environment-set-up)
+[Follow this link to learn more](https://rasa.com/docs/rasa/installation/environment-set-up)
+
+
+If these packages are already installed, these commands should display version numbers for each step, and you can skip to the next step.
+
+Otherwise, proceed with the instructions below to install them.
+
+**Ubuntu**: 
+
+```shell
+   sudo apt update
+   sudo apt install python3-dev python3-pip
+```
+
+**macOS**
+
+Install the [Homebrew](https://brew.sh/) package manager if you haven't already.
+
+Once you're done, you can install Python3.
+
+```shell
+
+   brew update
+   brew install python
+```
+
+**Windows**
+
+Make sure the Microsoft VC++ Compiler is installed, so python can compile any dependencies. You can get the compiler from [Visual Studio](https://visualstudio.microsoft.com/visual-cpp-build-tools/). Download the installer and select VC++ Build tools in the list.Install [Python 3](https://www.python.org/downloads/windows/) (64-bit version) for Windows.
+
+`C:\> pip3 install -U pip`
+
+
+## Virtual Environment Setup[#](https://rasa.com/docs/rasa/installation/environment-set-up#2-virtual-environment-setup)
+
+This step is optional, but we strongly recommend isolating python projects using virtual environments. Tools like [virtualenv](https://virtualenv.pypa.io/en/latest/) and [virtualenvwrapper](https://virtualenvwrapper.readthedocs.io/en/latest/) provide isolated Python environments, which are cleaner than installing packages system-wide (as they prevent dependency conflicts). They also let you install packages without root privileges.
+
 
 [⚠️](https://emojipedia.org/warning/#:~:text=Emoji%20Meaning,to%20BeReal%20%E2%9A%A0%EF%B8%8F%22%20push%20notification.) We will need to install the virtual environment so that we generate the default folders and files for the bot. 
 
@@ -67,6 +111,12 @@ Install [📦Rasa](https://emojipedia.org/package/) [Installing RASA and it's de
     ```shell
           pip install rasa
     ```
+
+This is a special case for [Apple machine that has M1 / M2 chipset](https://rasa.com/docs/rasa/installation/environment-set-up) Run:
+
+
+
+
 
 ### Generate default project files and folders 
 
