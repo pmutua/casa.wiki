@@ -6,6 +6,9 @@
 <blockquote>Currently, rasa supports the following Python versions: 3.7 , 3.8 , 3.9 and 3.10 . Note that Python 3.10 is not currently supported for rasa installations on Apple Silicon. The blocker consists of current inability to update to Tensorflow version >= 2.10. x which is pending the resolution of a Tensorflow bug.
 </blockquote>
 
+
+[⚠️](https://emojipedia.org/warning/#:~:text=Emoji%20Meaning,to%20BeReal%20%E2%9A%A0%EF%B8%8F%22%20push%20notification.) We will need to install the virtual environment so that we generate the default folders and files for the bot.
+
 ***
 
 <br/>
@@ -13,6 +16,8 @@
 <img align="left" src="https://user-images.githubusercontent.com/16241851/214778830-4ef397c0-7052-45e6-9631-65a6cca7b21e.png" width="40" height="40"/>**Windows users instructions**
 
 <br/>
+
+
 
 ```
 python3 -m venv env
@@ -53,7 +58,7 @@ source env/bin/activate
 
 ***
 
-# Install the Rasa Dependency
+# Install the Rasa Dependency in the virtual environment
 
 Install [📦Rasa](https://emojipedia.org/package/) [Installing RASA and it's dependencies](https://rasa.com/docs/rasa/installation/installing-rasa-open-source/) : Once Python is installed, you can install Rasa using pip, the package installer for Python. Open the command prompt or terminal and run the following command:
 
