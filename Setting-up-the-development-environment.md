@@ -80,7 +80,7 @@ If you want to deactivate the environment run `deactivate`
 
 <br/>
 
-<img align="left" src="https://user-images.githubusercontent.com/16241851/214779694-c8a546dd-5b95-466c-9ff8-b370a19fae1d.png" width="40" height="40"/><img align="left" src="https://user-images.githubusercontent.com/16241851/214779999-a8618078-6c9b-4ddc-a349-08c08e23ddc8.png" width="40" height="40"/>**MACOSX & Linux users instructions**
+<img align="left" src="https://user-images.githubusercontent.com/16241851/214779694-c8a546dd-5b95-466c-9ff8-b370a19fae1d.png" width="40" height="40"/><img align="left" src="https://user-images.githubusercontent.com/16241851/214779999-a8618078-6c9b-4ddc-a349-08c08e23ddc8.png" width="40" height="40"/>**Mac(with Intel chip) & Linux users instructions**
 
 <br/>
 
