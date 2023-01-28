@@ -209,6 +209,15 @@ pip install git+https://github.com/RasaHQ/rasa-sdk@3.0.2 --no-deps
 pip install git+https://github.com/RasaHQ/rasa.git@3.0.4 --no-deps
 Once that is finished you should be able to run Rasa!
 
+# If you face an issue with installation above you can run the following instructions:
+
+conda env create -v --name rasa2-8 -f env_rasa2-8.yml
+pip install git+https://github.com/vpol/text.git --no-deps
+pip install git+https://github.com/RasaHQ/rasa-sdk@2.8.0 --no-deps
+pip install git+https://github.com/RasaHQ/rasa@2.8.27 --no-deps
+
+# Then finally run: 
+
 python -m rasa --version
 python -m rasa init
 python -m rasa train
