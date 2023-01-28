@@ -80,8 +80,8 @@ Once you have completed these steps, you should have a working development envir
 
 # Deploy to Docker 
 
-1. Create a new file named `Dockerfile` in the root directory ie. `casa/Dockerfile`.
-2. Add the following in the `Dockerfile`: 
+### Step 1. Create a new file named `Dockerfile` in the root directory ie. `casa/Dockerfile`.
+### Step 2. Add the following in the `Dockerfile`: 
 
 ```Dockerfile
 
@@ -107,8 +107,21 @@ CMD ["run", "--enable-api", "port", "8080"]
 
 
 ```
-3.Build the Docker image using the command "docker build -t <image_name>:<version> .
+### Build the Docker image
 
-   Run: `docker build -t casa:v1 .`
+   This will take a while so be patient here is the syntax command `docker build -t <image_name>:<version> .`
+
+   Run the following: `docker build -t casa:v1 .`
+
+**Example output after running command**
+<img width="1078" alt="Screenshot 2023-01-28 at 15 56 27" src="https://user-images.githubusercontent.com/16241851/215267568-77c4c87d-4ecd-45e8-86e2-f226659fa912.png">
+
+  
+
+
+
+
+
+
 
 4. 
