@@ -13,7 +13,7 @@ If you like ❤️ this support 🤗 me by sharing the repository link and give 
 * [ℹ️](https://emojipedia.org/information/) [Rasa as an open source conversational AI framework](https://github.com/pmutua/casa/wiki/Rasa-as-an-open-source-conversational-AI-framework)
 🌟 [Bot potential features](https://github.com/pmutua/casa/wiki/Potential-features)
 
-# [▶️](https://emojiguide.com/symbols/play-button/#:~:text=play%20button%20%E2%96%B6%EF%B8%8F&text=This%20emoji%20is%20used%20when,You%20probably%20did!) Get Started
+# [▶️ Get Started](https://www.youtube.com/watch?v=U_OIeQsGASY&list=PL_aMW2I6sybjWONa-M5uBSkXaEfkyvseW)
 * 🔍 [Defining the intents & entities](https://github.com/pmutua/casa/wiki/Defining-the-intents-and-entities)
 * [💬](https://emojipedia.org/speech-balloon/) [Building the dialogue flow](https://github.com/pmutua/casa/wiki/Building-the-dialogue-flow)
 * [⚙️](https://emojipedia.org/gear/) [Setting up the development environment](https://github.com/pmutua/casa/wiki/Setting-up-the-development-environment)
