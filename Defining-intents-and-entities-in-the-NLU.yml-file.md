@@ -6,60 +6,65 @@ Here's an example of how you might define the details for the **intents** and **
 
 ```yml
 
-- intent: greeting
-  examples:
-  - Hi
-  - Hello
-  - Hey
-  - Good morning
-  - Good afternoon
+version: "3.1"
 
-- intent: find_property
-  examples:
-  - text: I'm looking for a 3-bedroom house in Nairobi for under Ksh 500,000.
-    entities:
-    - bedrooms: 3
-    - property_type: house
-    - location: Nairobi
-    - price_range: under Ksh 500,000
-  - text: Can you help me find a 2-bedroom apartment in Mombasa for under Ksh 1,000,000.
-    entities:
-    - bedrooms: 2
-    - property_type: apartment
-    - location: Mombasa
-    - price_range: under Ksh 1,000,000
-  - text: I need to find a 4-bedroom condo in Kisumu for between Ksh 1,000,000 and Ksh 2,000,000.
-    entities:
-    - bedrooms: 4
-    - property_type: condo
-    - location: Kisumu
-    - price_range: between Ksh 1,000,000 and Ksh 2,000,000
-
-- intent: list_properties
-  examples:
-  - I'd like to see a list of all properties for sale
-  - Can you show me all your listings
-  - I am interested in all the properties you have
-
-- intent: schedule_visit
-  examples:
-  - I'd like to schedule a visit
-  - Can you arrange a visit for me
-  - I want to see a property
-
-- intent: get_agent_info
-  examples:
-  - Can you tell me more about the agent handling this property
-  - Can I know more about the agent who is handling this case
-  - Who is the agent for this property
+nlu:
+- intent: greet
+  examples: |
+    - hey
+    - hello
+    - hi
+    - hello there
+    - good morning
+    - good evening
+    - moin
+    - hey there
+    - let's go
+    - hey dude
+    - goodmorning
+    - goodevening
+    - good afternoon
 
 - intent: goodbye
-  examples:
-  - Thanks
-  - Thank you
-  - Bye
-  - I am done
-  - I am good for now
+  examples: |
+    - cu
+    - good by
+    - cee you later
+    - good night
+    - bye
+    - goodbye
+    - have a nice day
+    - see you around
+    - bye bye
+    - see you later
+
+- intent: find_property
+  examples: |
+    - I'm looking for a [3](bedrooms)-bedroom [house](property_type) in [Nairobi](location) for under Ksh [500,000](price_range).
+
+- intent: list_properties
+  examples: |
+    - I'd like to see a list of all properties for sale
+    - Can you show me all your listings
+    - I am interested in all the properties you have
+
+- intent: schedule_visit
+  examples: |
+    - I'd like to schedule a visit.
+
+
+- intent: get_agent_info
+  examples: |
+    - Can you tell me more about the agent handling this property
+
+
+- intent: goodbye
+  examples: |
+    - Thanks
+    - Thank you
+    - Bye
+    - I am done
+    - I am good for now
 
 entity_synonyms:
   - property_type: [house,home]
