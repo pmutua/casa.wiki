@@ -3,8 +3,17 @@ The `stories.yml` file is where you define the dialogue flow for the chatbot by 
 Here's an example of how you might define the stories for a real estate agent bot in the `data/stories.yml` file:
 
 ```yml
-# stories.yml
+version: "3.1"
 
+stories:
+- story: happy path
+  steps:
+  - intent: greet
+  -  action: action_greet
+  - intent: find_property
+  - action: action_search_property
+  - intent: goodbye
+  - action: action_goodbye
 
 - story: list all properties
   steps:
