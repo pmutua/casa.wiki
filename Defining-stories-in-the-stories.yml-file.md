@@ -9,7 +9,7 @@ stories:
 - story: happy path
   steps:
   - intent: greet
-  -  action: action_greet
+  - action: action_greet
   - intent: find_property
   - action: action_search_property
   - intent: goodbye
@@ -18,31 +18,31 @@ stories:
 - story: list all properties
   steps:
   - intent: greet
-    action: action_greet
+  - action: action_greet
   - intent: list_properties
-    action: utter_property_list
+  - action: action_list_all_properties
   - intent: goodbye
-    action: action_goodbye
+  - action: action_goodbye
 
 - story: schedule visit
   steps:
   - intent: greet
-    action: action_greet
+  - action: action_greet
   - intent: find_property
-    action: action_search_property
+  - action: action_search_property
   - intent: schedule_visit
-    action: utter_schedule_visit
+  - action: action_schedule_visit
   - intent: goodbye
-    action: action_goodbye
+  - action: action_goodbye
 
 - story: agent information
   steps:
   - intent: greet
-    action: action_greet
+  - action: action_greet
   - intent: get_agent_info
-    action: action_get_agent_info
+  - action: action_get_agent_info
   - intent: goodbye
-    action: action_goodbye
+  - action: action_goodbye
 ```
 
 Each story represents a possible scenario or path that the user might take, and the stories can be combined to cover multiple scenarios. Each story starts with a greeting intent, asking for the user's goal and ends with goodbye intent, which should be the final step in most of the stories.
