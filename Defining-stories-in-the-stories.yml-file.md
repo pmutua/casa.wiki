@@ -5,39 +5,30 @@ Here's an example of how you might define the stories for a real estate agent bo
 ```yml
 # stories.yml
 
-stories:
-- story: happy path
-  steps:
-  - intent: greeting
-    action: action_greet
-  - intent: find_property
-    action: action_search_property
-  - intent: goodbye
-    action: action_goodbye
 
 - story: list all properties
   steps:
-  - intent: greeting
+  - intent: greet
     action: action_greet
   - intent: list_properties
-    action: action_list_all_properties
+    action: utter_property_list
   - intent: goodbye
     action: action_goodbye
 
 - story: schedule visit
   steps:
-  - intent: greeting
+  - intent: greet
     action: action_greet
   - intent: find_property
     action: action_search_property
   - intent: schedule_visit
-    action: action_schedule_visit
+    action: utter_schedule_visit
   - intent: goodbye
     action: action_goodbye
 
 - story: agent information
   steps:
-  - intent: greeting
+  - intent: greet
     action: action_greet
   - intent: get_agent_info
     action: action_get_agent_info
