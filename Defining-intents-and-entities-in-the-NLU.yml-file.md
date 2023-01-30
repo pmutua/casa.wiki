@@ -6,7 +6,6 @@ Here's an example of how you might define the details for the **intents** and **
 
 ```yml
 
-common_examples:
 - intent: greeting
   examples:
   - Hi
