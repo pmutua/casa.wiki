@@ -1,6 +1,8 @@
 The rules.yml file is used to define the rules that the bot should follow when making decisions. Here is an example of what you might include in the rules.yml file for a real estate agent bot based on the current use case:
 
 ```yml
+version: "3.1"
+
 rules:
   - rule: "if the user wants to schedule a visit, then ask for their phone number and email"
     steps:
@@ -24,7 +26,6 @@ rules:
     steps:
     - intent: "get_all_properties"
     - action: "action_ask_for_email"
-
 ```
 
 In this example, four rules are defined, each rule checks for a specific intent and then triggers a series of actions.
