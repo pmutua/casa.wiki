@@ -34,7 +34,7 @@ class ActionSearchProperty(Action):
         properties = search_properties(bedrooms, property_type, location, price_range)
         
         # Send the results to the user via email
-        send_email(tracker.get_slot("email"), properties)
+        send_email(tracker.get_slot("user_email"), properties)
         
         # Send a message to the user to confirm that the email has been sent
         dispatcher.utter_template("utter_property_list", tracker)
@@ -50,7 +50,7 @@ class ActionListAllProperties(Action):
         properties = get_all_properties()
         
         # Send the results to the user via email
-        send_email(tracker.get_slot("email"), properties)
+        send_email(tracker.get_slot("user_email"), properties)
         
         # Send a message to the user to confirm that the email has been sent
         dispatcher.utter_template("utter_all_properties", tracker)
@@ -65,10 +65,10 @@ class ActionAskForEmail(Action):
 
     def run(self, dispatcher: CollectingDispatcher, tracker: Tracker, domain: Dict[Text, Any]) -> List[Dict[Text, Any]]:
         """Ask the user for their email if it's not already provided"""
-        email = tracker.get_slot("email")
+        email = tracker.get_slot("user_email")
         if not email:
             dispatcher.utter_template("utter_ask_for_email", tracker)
-            return [SlotSet("email", None)]
+            return [SlotSet("user_email", None)]
         return []
 
 
@@ -87,7 +87,7 @@ class ActionScheduleVisit(Action):
         schedule_visit(property_address, visit_date, visit_time)
         
         # Send a confirmation email to the user
-        send_email(tracker.get_slot("email"), "Visit scheduled for " + property_address + " on " + visit_date + " at " + visit_time)
+        send_email(tracker.get_slot("user_email"), "Visit scheduled for " + property_address + " on " + visit_date + " at " + visit_time)
         
         # Send a message to the user to confirm that the visit has been scheduled
         dispatcher.utter_template("utter_schedule_visit", tracker)
@@ -106,7 +106,7 @@ class ActionGetAgentInfo(Action):
         agent_info = get_agent_info(agent_name)
         
         # Send the agent's information to the user via email
-        send_email(tracker.get_slot("email"), agent_info)
+        send_email(tracker.get_slot("agent_email"), agent_info)
         
         # Send a message to the user to confirm that the agent's information has been sent
         dispatcher.utter_template("utter_agent_info", tracker)
@@ -128,10 +128,6 @@ class ActionGoodbye(Action):
         """
         dispatcher.utter_template("utter_goodbye", tracker)
         return []
-
-
-
-
 ```
 
 
