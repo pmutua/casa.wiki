@@ -7,7 +7,7 @@ Here's an example of what you might include in the domain.yml file for a real es
 version: "3.1"
 
 intents:
-- greeting
+- greet
 - find_property
 - list_properties
 - schedule_visit
@@ -106,6 +106,7 @@ templates:
 session_config:
   session_expiration_time: 60
   carry_over_slots_to_new_session: true
+
 
 
 ```
