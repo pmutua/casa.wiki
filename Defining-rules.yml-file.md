@@ -7,25 +7,22 @@ rules:
   - rule: "if the user wants to schedule a visit, then ask for their phone number and email"
     steps:
     - intent: "schedule_visit"
-    - action: "action_ask_for_phone_number"
     - action: "action_ask_for_email"
     
   - rule: "if the user wants to get information about an agent, then ask for the agent's name and email"
     steps:
     - intent: "get_agent_info"
-    - action: "action_ask_for_agent_name"
     - action: "action_ask_for_email"
     
   - rule: "if the user wants to search for properties, then ask for the location and property type"
     steps:
-    - intent: "search_properties"
-    - action: "action_ask_for_location"
-    - action: "action_ask_for_property_type"
+    - intent: "find_property"
+    - action: "action_search_property"
     
-  - rule: "if the user wants to get all properties, then ask for the email"
-    steps:
-    - intent: "get_all_properties"
-    - action: "action_ask_for_email"
+  # - rule: "if the user wants to get all properties, then ask for the email"
+  #   steps:
+  #   - intent: "action_list_all_properties"
+  #   - action: "action_ask_for_email"
 ```
 
 In this example, four rules are defined, each rule checks for a specific intent and then triggers a series of actions.
