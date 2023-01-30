@@ -69,7 +69,6 @@ nlu:
 entity_synonyms:
   - property_type: [house,home]
   - location: [city,place]
-
 ```
 
 
