@@ -4,6 +4,8 @@ Here's an example of what you might include in the domain.yml file for a real es
 
 ```markdown 
 
+version: "3.1"
+
 intents:
 - greeting
 - find_property
@@ -18,10 +20,65 @@ entities:
 - price_range
 - bedrooms
 - agent_name
+- user_email
+- property_address
+- visit_date
+- visit_time
+- agent_email
 
 slots:
-  email:
+  user_email:
     type: text
+    mappings:
+    - type: from_entity
+      entity: user_email
+  bedrooms:
+    type: text 
+    mappings:
+    - type: from_entity
+      entity: bedrooms
+  property_type:
+    type: text 
+    mappings:
+    - type: from_entity
+      entity: property_type
+  location:
+      type: text
+      mappings:
+      - type: from_entity
+        entity: location
+      
+  price_range:
+    type: text 
+    mappings:
+    - type: from_entity
+      entity: price_range
+  property_address:
+    type: text 
+    mappings:
+    - type: from_entity
+      entity: property_address
+  visit_date:
+    type: text 
+    mappings:
+    - type: from_entity
+      entity: visit_date
+  visit_time:
+    type: text 
+    mappings:
+    - type: from_entity
+      entity: visit_time
+  agent_name:
+    type: text
+    mappings:
+    - type: from_entity
+      entity: agent_name
+  agent_email:
+    type: text
+    mappings:
+    - type: from_entity
+      entity: agent_email
+    
 
 actions:
 - action_greet
@@ -45,6 +102,10 @@ templates:
     - text: "The agent handling this property is {agent_name}. He has been in the real estate industry for over {agent_experience} years and has helped many customers find their dream home. Would you like me to connect you with him?"
   utter_goodbye:
     - text: "You're welcome! Don't hesitate to reach out if you need any further assistance. Have a great day!"
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true
 
 
 ```
